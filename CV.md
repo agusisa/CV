@@ -8,13 +8,30 @@ agustindxm@gmail.com · +54 9 1122965128 · Tandil, Buenos Aires, Argentina
 
 ---
 
-## DualBoot · Nov 2024 - Present
+## DualBoot · Epic Games · Aug 2026 - Present
+
+**Full-Stack / AI Engineer** · Client: Epic Games
+
+Building GenMedia, an internal generative AI platform for artists. It creates and edits images, video, audio, and 3D with models from multiple providers, and organizes results in a library and collaborative canvases. I develop the interfaces to generate content, compare models, and work with references.
+
+Also building MegaReview, an internal review tool for art and animation productions. Teams review versions of their work, comment on them, and approve them in real-time sessions.
+
+I work with AI agent workflows (Claude Code, MCP):
+
+- Several agents in parallel on different tasks
+- Integration with Jira and GitHub
+- Automated code review by bots
+- Agent-assisted QA in the browser
+
+**Technologies:** React · TypeScript · LLMs · MCP · Claude Code
+
+## DualBoot · Suzy · Nov 2024 - Aug 2026
 
 **Frontend Architect** · Client: Suzy (AI-powered market research platform)
 
 Serving as Frontend Architect for Suzy, an AI-powered platform that delivers real-time consumer insights across quantitative and qualitative workflows with advanced segmentation.
 
-I lead the frontend architecture and delivery of multiple solutions with a small, distributed team — currently working with both Angular and React. I set technical direction, establish standards and best practices, and mentor engineers through design and implementation to ensure scalability, performance, and maintainability. For daily development, I leverage AI-assisted workflows with Claude and Cursor to accelerate implementation and maintain code quality. I coordinate deployments using the Azure suite, partnering with cross-functional stakeholders to align timelines, reduce risk, and keep releases predictable.
+I led the frontend architecture and delivery of multiple solutions with a small, distributed team, working with both Angular and React. I set technical direction, established standards and best practices, and mentored engineers through design and implementation to ensure scalability, performance, and maintainability. For daily development, I used AI-assisted workflows with Claude and Cursor to accelerate implementation and maintain code quality. I coordinated deployments using the Azure suite, partnering with cross-functional stakeholders to align timelines, reduce risk, and keep releases predictable.
 
 **Technologies:** Angular 20 · React · TypeScript · Claude · Cursor · Microsoft Azure (Azure DevOps)
 

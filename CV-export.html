@@ -524,7 +524,7 @@
 
   <!-- About -->
   <div class="about-block" data-i18n="about">
-    Frontend Architect with 11+ years building scalable UI platforms for enterprise products across market research, hospitality, healthcare, logistics, and fintech. I lead distributed teams, establish architectural standards, and drive technical strategy. Currently leveraging AI-assisted development with agentic workflows to deliver sprint-level implementations in days, without compromising code quality or architectural integrity.
+    Frontend Architect with 12+ years building scalable UI platforms for enterprise products across games, market research, hospitality, healthcare, logistics, and fintech. I lead distributed teams, establish architectural standards, and drive technical strategy. Currently full-stack and AI engineer on Epic Games via DualBoot, building GenMedia and MegaReview for art and animation teams.
   </div>
 
   <!-- Skills -->
@@ -596,6 +596,41 @@
   <!-- Experience -->
   <main>
 
+    <section class="experience" id="epic">
+      <div class="exp-header">
+        <div class="company-logos">
+          <img class="company-logo" src="assets/dualboot-logo.png" alt="DualBoot">
+          <img class="company-logo" src="https://logos-api.apistemic.com/domain:epicgames.com" alt="Epic Games" onerror="this.classList.add('hidden')">
+        </div>
+        <div>
+          <h2>DualBoot Partners</h2>
+          <span class="date" data-i18n="epic-date">Aug 2026 — Present</span>
+        </div>
+      </div>
+      <div class="exp-role" data-i18n="epic-role">Full-Stack / AI Engineer · Client: Epic Games</div>
+      <p data-i18n="epic-p1">Building <span class="highlight">GenMedia</span>, an internal generative AI platform for artists. It creates and edits images, video, audio, and 3D with models from multiple providers, and organizes results in a library and collaborative canvases. I develop the interfaces to generate content, compare models, and work with references.</p>
+      <p data-i18n="epic-p2">Also building <span class="highlight">MegaReview</span>, an internal review tool for art and animation productions. Teams review versions of their work, comment on them, and approve them in real-time sessions.</p>
+      <p data-i18n="epic-p3">I work with <span class="highlight">AI agent workflows</span> (Claude Code, MCP).</p>
+      <ul>
+        <li data-i18n="epic-li1">Several agents in parallel on different tasks</li>
+        <li data-i18n="epic-li2">Integration with Jira and GitHub</li>
+        <li data-i18n="epic-li3">Automated code review by bots</li>
+        <li data-i18n="epic-li4">Agent-assisted QA in the browser</li>
+      </ul>
+      <div class="ai-badge">
+        <span class="ai-label" data-i18n="ai-assisted">AI-Assisted</span>
+        <span class="ai-tool">
+          <img src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=64" alt="Claude Code" loading="lazy">
+          Claude Code
+        </span>
+        <span class="ai-tool">
+          <img src="https://www.google.com/s2/favicons?domain=modelcontextprotocol.io&sz=64" alt="MCP" loading="lazy">
+          MCP
+        </span>
+      </div>
+      <div class="tech-row"><span class="tech-label" data-i18n="stack-label">Stack</span><span class="tech-pill">React</span><span class="tech-pill">TypeScript</span><span class="tech-pill">LLMs</span><span class="tech-pill">MCP</span><span class="tech-pill">Claude Code</span></div>
+    </section>
+
     <section class="experience">
       <div class="exp-header">
         <div class="company-logos">
@@ -604,12 +639,12 @@
         </div>
         <div>
           <h2>DualBoot Partners</h2>
-          <span class="date" data-i18n="dualboot-date">Nov 2024 — Present</span>
+          <span class="date" data-i18n="dualboot-date">Nov 2024 — Aug 2026</span>
         </div>
       </div>
       <div class="exp-role" data-i18n="dualboot-role">Frontend Architect · Client: Suzy (AI-powered market research platform)</div>
-      <p data-i18n="dualboot-p1">Architecting and delivering multiple frontend platforms for <span class="highlight">Suzy's AI-powered market research engine</span> serving enterprise clients with real-time consumer insights across quantitative and qualitative workflows.</p>
-      <p data-i18n="dualboot-p2">Leading frontend architecture and delivery with a distributed team across <span class="highlight">Angular and React</span>. Setting technical direction, establishing standards and component libraries, and mentoring engineers on architecture patterns. Pioneering <span class="highlight">AI-assisted agentic workflows with Claude and Cursor</span> — delivering implementations that previously required multi-sprint cycles in a fraction of the time while maintaining full code quality and architectural coherence. Coordinating releases through Azure DevOps pipelines.</p>
+      <p data-i18n="dualboot-p1">Architected and delivered multiple frontend platforms for <span class="highlight">Suzy's AI-powered market research engine</span>, serving enterprise clients with real-time consumer insights across quantitative and qualitative workflows.</p>
+      <p data-i18n="dualboot-p2">Led frontend architecture and delivery with a distributed team across <span class="highlight">Angular and React</span>. Set technical direction, established standards and component libraries, and mentored engineers on architecture patterns. Pioneered <span class="highlight">AI-assisted agentic workflows with Claude and Cursor</span>, delivering implementations that previously required multi-sprint cycles in a fraction of the time while maintaining full code quality and architectural coherence. Coordinated releases through Azure DevOps pipelines and partnered with cross-functional stakeholders to align timelines and keep deployments predictable.</p>
       <div class="ai-badge">
         <span class="ai-label" data-i18n="ai-assisted">AI-Assisted</span>
         <span class="ai-tool"><img src="https://www.google.com/s2/favicons?domain=anthropic.com&sz=64" alt="Claude"> Claude</span>
@@ -823,7 +858,7 @@
 var translations = {
   en: {
     'role-title': 'Frontend Architect &amp; Technical Leader',
-    'about': 'Frontend Architect with 11+ years building scalable UI platforms for enterprise products across market research, hospitality, healthcare, logistics, and fintech. I lead distributed teams, establish architectural standards, and drive technical strategy. Currently leveraging AI-assisted development with agentic workflows to deliver sprint-level implementations in days, without compromising code quality or architectural integrity.',
+    'about': 'Frontend Architect with 12+ years building scalable UI platforms for enterprise products across games, market research, hospitality, healthcare, logistics, and fintech. I lead distributed teams, establish architectural standards, and drive technical strategy. Currently full-stack and AI engineer on Epic Games via DualBoot, building GenMedia and MegaReview for art and animation teams.',
     'download-cv': 'Download CV',
     'skills-title': 'Core Skills',
     'cat-frontend': 'Frontend',
@@ -853,10 +888,19 @@ var translations = {
     'musician-label': 'Musician — ',
     'stack-label': 'Stack',
     'ai-assisted': 'AI-Assisted',
-    'dualboot-date': 'Nov 2024 — Present',
+    'epic-date': 'Aug 2026 — Present',
+    'epic-role': 'Full-Stack / AI Engineer · Client: Epic Games',
+    'epic-p1': 'Building <span class="highlight">GenMedia</span>, an internal generative AI platform for artists. It creates and edits images, video, audio, and 3D with models from multiple providers, and organizes results in a library and collaborative canvases. I develop the interfaces to generate content, compare models, and work with references.',
+    'epic-p2': 'Also building <span class="highlight">MegaReview</span>, an internal review tool for art and animation productions. Teams review versions of their work, comment on them, and approve them in real-time sessions.',
+    'epic-p3': 'I work with <span class="highlight">AI agent workflows</span> (Claude Code, MCP).',
+    'epic-li1': 'Several agents in parallel on different tasks',
+    'epic-li2': 'Integration with Jira and GitHub',
+    'epic-li3': 'Automated code review by bots',
+    'epic-li4': 'Agent-assisted QA in the browser',
+    'dualboot-date': 'Nov 2024 — Aug 2026',
     'dualboot-role': 'Frontend Architect · Client: Suzy (AI-powered market research platform)',
-    'dualboot-p1': 'Architecting and delivering multiple frontend platforms for <span class="highlight">Suzy\'s AI-powered market research engine</span> serving enterprise clients with real-time consumer insights across quantitative and qualitative workflows.',
-    'dualboot-p2': 'Leading frontend architecture and delivery with a distributed team across <span class="highlight">Angular and React</span>. Setting technical direction, establishing standards and component libraries, and mentoring engineers on architecture patterns. Pioneering <span class="highlight">AI-assisted agentic workflows with Claude and Cursor</span> — delivering implementations that previously required multi-sprint cycles in a fraction of the time while maintaining full code quality and architectural coherence. Coordinating releases through Azure DevOps pipelines, partnering with cross-functional stakeholders to align timelines and keep deployments predictable.',
+    'dualboot-p1': 'Architected and delivered multiple frontend platforms for <span class="highlight">Suzy\'s AI-powered market research engine</span>, serving enterprise clients with real-time consumer insights across quantitative and qualitative workflows.',
+    'dualboot-p2': 'Led frontend architecture and delivery with a distributed team across <span class="highlight">Angular and React</span>. Set technical direction, established standards and component libraries, and mentored engineers on architecture patterns. Pioneered <span class="highlight">AI-assisted agentic workflows with Claude and Cursor</span>, delivering implementations that previously required multi-sprint cycles in a fraction of the time while maintaining full code quality and architectural coherence. Coordinated releases through Azure DevOps pipelines and partnered with cross-functional stakeholders to align timelines and keep deployments predictable.',
     'applaudo-date': 'Jul 2024 — Nov 2024',
     'applaudo-role': 'Technical Lead · Government Client: Municipality of Zacatecoluca (El Salvador)',
     'applaudo-p1': 'Led a <span class="highlight">7-person frontend team</span> to deliver a Tax Management System for the Municipality of Zacatecoluca under El Salvador\'s Secretariat of Technological Innovation. Defined architecture, established code review processes, and <span class="highlight">drove execution across a three-month delivery window</span>.',
@@ -918,7 +962,7 @@ var translations = {
   },
   es: {
     'role-title': 'Arquitecto Frontend &amp; Líder Técnico',
-    'about': 'Arquitecto Frontend con más de 11 años construyendo plataformas UI escalables para productos empresariales en investigación de mercado, hotelería, salud, logística y fintech. Lidero equipos distribuidos, establezco estándares arquitectónicos e impulso la estrategia técnica. Actualmente aprovechando el desarrollo asistido por IA con flujos de trabajo agénticos para entregar implementaciones de nivel sprint en días, sin comprometer la calidad del código ni la integridad arquitectónica.',
+    'about': 'Arquitecto Frontend con más de 12 años construyendo plataformas UI escalables para productos empresariales en videojuegos, investigación de mercado, hotelería, salud, logística y fintech. Lidero equipos distribuidos, establezco estándares arquitectónicos e impulso la estrategia técnica. Actualmente full-stack e ingeniero de IA en Epic Games vía DualBoot, construyendo GenMedia y MegaReview para equipos de arte y animación.',
     'download-cv': 'Descargar CV',
     'skills-title': 'Habilidades Clave',
     'cat-frontend': 'Frontend',
@@ -948,10 +992,19 @@ var translations = {
     'musician-label': 'Músico — ',
     'stack-label': 'Stack',
     'ai-assisted': 'Asistido por IA',
-    'dualboot-date': 'Nov 2024 — Presente',
+    'epic-date': 'Ago 2026 — Presente',
+    'epic-role': 'Full-Stack / AI Engineer · Cliente: Epic Games',
+    'epic-p1': 'Desarrollo <span class="highlight">GenMedia</span>, una plataforma interna de IA generativa para artistas. Permite crear y editar imágenes, video, audio y 3D con varios modelos de distintos proveedores, y organizar los resultados en una biblioteca y en canvas colaborativos. Desarrollo las interfaces para generar contenido, comparar modelos y trabajar con referencias.',
+    'epic-p2': 'También <span class="highlight">MegaReview</span>, una herramienta interna de revisión para producciones de arte y animación. Los equipos revisan versiones de su trabajo, las comentan y las aprueban en sesiones en tiempo real.',
+    'epic-p3': 'Trabajo con flujos basados en <span class="highlight">agentes de IA</span> (Claude Code, MCP).',
+    'epic-li1': 'Varios agentes en paralelo sobre distintas tareas',
+    'epic-li2': 'Integración con Jira y GitHub',
+    'epic-li3': 'Revisión de código automatizada por bots',
+    'epic-li4': 'QA en el navegador asistida por agentes',
+    'dualboot-date': 'Nov 2024 — Ago 2026',
     'dualboot-role': 'Arquitecto Frontend · Cliente: Suzy (plataforma de investigación de mercado con IA)',
-    'dualboot-p1': 'Arquitectura y entrega de múltiples plataformas frontend para el <span class="highlight">motor de investigación de mercado con IA de Suzy</span>, sirviendo a clientes empresariales con insights de consumidores en tiempo real en flujos cuantitativos y cualitativos.',
-    'dualboot-p2': 'Liderando la arquitectura y entrega frontend con un equipo distribuido en <span class="highlight">Angular y React</span>. Definiendo la dirección técnica, estableciendo estándares y bibliotecas de componentes, y mentoreando ingenieros en patrones de arquitectura. Pionero en <span class="highlight">flujos de trabajo agénticos asistidos por IA con Claude y Cursor</span>, entregando implementaciones que antes requerían ciclos de múltiples sprints en una fracción del tiempo, manteniendo la calidad total del código y la coherencia arquitectónica. Coordinando releases a través de pipelines de Azure DevOps, colaborando con stakeholders multifuncionales para alinear cronogramas y mantener despliegues predecibles.',
+    'dualboot-p1': 'Arquitecté y entregué múltiples plataformas frontend para el <span class="highlight">motor de investigación de mercado con IA de Suzy</span>, que servían a clientes empresariales con insights de consumidores en tiempo real en flujos cuantitativos y cualitativos.',
+    'dualboot-p2': 'Lideré la arquitectura y la entrega frontend con un equipo distribuido en <span class="highlight">Angular y React</span>. Definí la dirección técnica, establecí estándares y bibliotecas de componentes, y mentoreé ingenieros en patrones de arquitectura. Fui pionero en <span class="highlight">flujos de trabajo agénticos asistidos por IA con Claude y Cursor</span>, y entregué implementaciones que antes requerían ciclos de múltiples sprints en una fracción del tiempo, manteniendo la calidad del código y la coherencia arquitectónica. Coordiné releases a través de pipelines de Azure DevOps y alineé cronogramas con stakeholders para mantener despliegues predecibles.',
     'applaudo-date': 'Jul 2024 — Nov 2024',
     'applaudo-role': 'Líder Técnico · Cliente Gubernamental: Municipalidad de Zacatecoluca (El Salvador)',
     'applaudo-p1': 'Lideré un <span class="highlight">equipo frontend de 7 personas</span> para entregar un Sistema de Gestión Tributaria para la Municipalidad de Zacatecoluca bajo la Secretaría de Innovación Tecnológica de El Salvador. Definí la arquitectura, establecí procesos de revisión de código e <span class="highlight">impulsé la ejecución en una ventana de entrega de tres meses</span>.',
@@ -1013,7 +1066,7 @@ var translations = {
   },
   pt: {
     'role-title': 'Arquiteto Frontend &amp; Líder Técnico',
-    'about': 'Arquiteto Frontend com mais de 11 anos construindo plataformas UI escaláveis para produtos empresariais em pesquisa de mercado, hotelaria, saúde, logística e fintech. Lidero equipes distribuídas, estabeleço padrões arquitetônicos e impulsiono a estratégia técnica. Atualmente aproveitando o desenvolvimento assistido por IA com fluxos de trabalho agênticos para entregar implementações de nível sprint em dias, sem comprometer a qualidade do código nem a integridade arquitetônica.',
+    'about': 'Arquiteto Frontend com mais de 12 anos construindo plataformas UI escaláveis para produtos empresariais em games, pesquisa de mercado, hotelaria, saúde, logística e fintech. Lidero equipes distribuídas, estabeleço padrões arquitetônicos e impulsiono a estratégia técnica. Atualmente full-stack e engenheiro de IA na Epic Games via DualBoot, construindo GenMedia e MegaReview para equipes de arte e animação.',
     'download-cv': 'Baixar CV',
     'skills-title': 'Habilidades Principais',
     'cat-frontend': 'Frontend',
@@ -1043,10 +1096,19 @@ var translations = {
     'musician-label': 'Músico — ',
     'stack-label': 'Stack',
     'ai-assisted': 'Assistido por IA',
-    'dualboot-date': 'Nov 2024 — Presente',
+    'epic-date': 'Ago 2026 — Presente',
+    'epic-role': 'Engenheiro Full-Stack / IA · Cliente: Epic Games',
+    'epic-p1': 'Desenvolvo o <span class="highlight">GenMedia</span>, uma plataforma interna de IA generativa para artistas. Permite criar e editar imagens, vídeo, áudio e 3D com vários modelos de diferentes provedores, e organizar os resultados numa biblioteca e em canvas colaborativos. Desenvolvo as interfaces para gerar conteúdo, comparar modelos e trabalhar com referências.',
+    'epic-p2': 'Também o <span class="highlight">MegaReview</span>, uma ferramenta interna de revisão para produções de arte e animação. As equipes revisam versões do trabalho, comentam e aprovam em sessões em tempo real.',
+    'epic-p3': 'Trabalho com fluxos baseados em <span class="highlight">agentes de IA</span> (Claude Code, MCP).',
+    'epic-li1': 'Vários agentes em paralelo em tarefas diferentes',
+    'epic-li2': 'Integração com Jira e GitHub',
+    'epic-li3': 'Revisão de código automatizada por bots',
+    'epic-li4': 'QA no navegador assistida por agentes',
+    'dualboot-date': 'Nov 2024 — Ago 2026',
     'dualboot-role': 'Arquiteto Frontend · Cliente: Suzy (plataforma de pesquisa de mercado com IA)',
-    'dualboot-p1': 'Arquitetando e entregando múltiplas plataformas frontend para o <span class="highlight">motor de pesquisa de mercado com IA da Suzy</span>, atendendo clientes empresariais com insights de consumidores em tempo real em fluxos quantitativos e qualitativos.',
-    'dualboot-p2': 'Liderando a arquitetura e entrega frontend com uma equipe distribuída em <span class="highlight">Angular e React</span>. Definindo a direção técnica, estabelecendo padrões e bibliotecas de componentes, e mentorando engenheiros em padrões de arquitetura. Pioneiro em <span class="highlight">fluxos de trabalho agênticos assistidos por IA com Claude e Cursor</span>, entregando implementações que antes exigiam ciclos de múltiplos sprints em uma fração do tempo, mantendo a qualidade total do código e a coerência arquitetônica. Coordenando releases através de pipelines do Azure DevOps, colaborando com stakeholders multifuncionais para alinhar cronogramas e manter deployments previsíveis.',
+    'dualboot-p1': 'Arquitetei e entreguei múltiplas plataformas frontend para o <span class="highlight">motor de pesquisa de mercado com IA da Suzy</span>, atendendo clientes empresariais com insights de consumidores em tempo real em fluxos quantitativos e qualitativos.',
+    'dualboot-p2': 'Liderei a arquitetura e a entrega frontend com uma equipe distribuída em <span class="highlight">Angular e React</span>. Defini a direção técnica, estabeleci padrões e bibliotecas de componentes, e mentorei engenheiros em padrões de arquitetura. Fui pioneiro em <span class="highlight">fluxos de trabalho agênticos assistidos por IA com Claude e Cursor</span>, e entreguei implementações que antes exigiam ciclos de múltiplos sprints em uma fração do tempo, mantendo a qualidade do código e a coerência arquitetônica. Coordenei releases através de pipelines do Azure DevOps e alinhei cronogramas com stakeholders para manter deployments previsíveis.',
     'applaudo-date': 'Jul 2024 — Nov 2024',
     'applaudo-role': 'Líder Técnico · Cliente Governamental: Município de Zacatecoluca (El Salvador)',
     'applaudo-p1': 'Liderei uma <span class="highlight">equipe frontend de 7 pessoas</span> para entregar um Sistema de Gestão Tributária para o Município de Zacatecoluca sob a Secretaria de Inovação Tecnológica de El Salvador. Defini a arquitetura, estabeleci processos de revisão de código e <span class="highlight">impulsionei a execução em uma janela de entrega de três meses</span>.',
